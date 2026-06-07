@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+downloads/
+logs/
+certs/
+
+data/large_*.bin
+*.rar
+*.zip
