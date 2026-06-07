@@ -4,12 +4,12 @@
     "filename": "test.txt",
     "chunk_size": 65536,
     "returncode": 0,
-    "elapsed_seconds": 0.0039,
+    "elapsed_seconds": 0.0019,
     "downloaded_hash": "3910b929da4161f262d5483e2effc973978e8e1e2ba2fb1405ef4f627b98f8d2",
     "expected_hash": "3910b929da4161f262d5483e2effc973978e8e1e2ba2fb1405ef4f627b98f8d2",
     "hash_match": true,
-    "client_log": "logs/client_small_64k.log",
-    "server_log": "logs/server_small_64k.log"
+    "client_log": "work/logs/client_small_64k.log",
+    "server_log": "work/logs/server_small_64k.log"
   },
   {
     "case": "missing_64k",
@@ -20,67 +20,67 @@
     "downloaded_hash": null,
     "expected_hash": null,
     "hash_match": false,
-    "client_log": "logs/client_missing_64k.log",
-    "server_log": "logs/server_missing_64k.log"
+    "client_log": "work/logs/client_missing_64k.log",
+    "server_log": "work/logs/server_missing_64k.log"
   },
   {
     "case": "large_4k",
     "filename": "large_60mb.bin",
     "chunk_size": 4096,
     "returncode": 0,
-    "elapsed_seconds": 0.1261,
+    "elapsed_seconds": 0.1271,
     "downloaded_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "expected_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "hash_match": true,
-    "client_log": "logs/client_large_4k.log",
-    "server_log": "logs/server_large_4k.log"
+    "client_log": "work/logs/client_large_4k.log",
+    "server_log": "work/logs/server_large_4k.log"
   },
   {
     "case": "large_16k",
     "filename": "large_60mb.bin",
     "chunk_size": 16384,
     "returncode": 0,
-    "elapsed_seconds": 0.0772,
+    "elapsed_seconds": 0.0784,
     "downloaded_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "expected_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "hash_match": true,
-    "client_log": "logs/client_large_16k.log",
-    "server_log": "logs/server_large_16k.log"
+    "client_log": "work/logs/client_large_16k.log",
+    "server_log": "work/logs/server_large_16k.log"
   },
   {
     "case": "large_64k",
     "filename": "large_60mb.bin",
     "chunk_size": 65536,
     "returncode": 0,
-    "elapsed_seconds": 0.07,
+    "elapsed_seconds": 0.0732,
     "downloaded_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "expected_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "hash_match": true,
-    "client_log": "logs/client_large_64k.log",
-    "server_log": "logs/server_large_64k.log"
+    "client_log": "work/logs/client_large_64k.log",
+    "server_log": "work/logs/server_large_64k.log"
   },
   {
     "case": "large_256k",
     "filename": "large_60mb.bin",
     "chunk_size": 262144,
     "returncode": 0,
-    "elapsed_seconds": 0.0673,
+    "elapsed_seconds": 0.0725,
     "downloaded_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "expected_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "hash_match": true,
-    "client_log": "logs/client_large_256k.log",
-    "server_log": "logs/server_large_256k.log"
+    "client_log": "work/logs/client_large_256k.log",
+    "server_log": "work/logs/server_large_256k.log"
   },
   {
     "case": "large_1m",
     "filename": "large_60mb.bin",
     "chunk_size": 1048576,
     "returncode": 0,
-    "elapsed_seconds": 0.0708,
+    "elapsed_seconds": 0.0663,
     "downloaded_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "expected_hash": "0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c",
     "hash_match": true,
-    "client_log": "logs/client_large_1m.log",
-    "server_log": "logs/server_large_1m.log"
+    "client_log": "work/logs/client_large_1m.log",
+    "server_log": "work/logs/server_large_1m.log"
   }
 ]

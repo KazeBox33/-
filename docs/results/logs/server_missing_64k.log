@@ -1,0 +1,4 @@
+[server] listening on 127.0.0.1:19100 root=/Users/xiedongjin/Documents/Codex/2026-06-07/files-mentioned-by-the-user-pdf/work/testdata chunk_size=65536 ssl=False
+[server] client connected: 127.0.0.1:59098
+[server] error for 127.0.0.1:59098: file not found: missing.txt
+[server] connection closed: 127.0.0.1:59098

@@ -1,0 +1,15 @@
+[server] listening on 127.0.0.1:19105 root=/Users/xiedongjin/Documents/Codex/2026-06-07/files-mentioned-by-the-user-pdf/work/testdata chunk_size=1048576 ssl=False
+[server] client connected: 127.0.0.1:59106
+[server] 127.0.0.1:59106 progress=  1.67% sent=1048576/62914560 bytes speed=3320.43 MiB/s
+[server] 127.0.0.1:59106 progress= 10.00% sent=6291456/62914560 bytes speed=2784.60 MiB/s
+[server] 127.0.0.1:59106 progress= 20.00% sent=12582912/62914560 bytes speed=2677.87 MiB/s
+[server] 127.0.0.1:59106 progress= 30.00% sent=18874368/62914560 bytes speed=1809.90 MiB/s
+[server] 127.0.0.1:59106 progress= 40.00% sent=25165824/62914560 bytes speed=1880.70 MiB/s
+[server] 127.0.0.1:59106 progress= 50.00% sent=31457280/62914560 bytes speed=1686.38 MiB/s
+[server] 127.0.0.1:59106 progress= 60.00% sent=37748736/62914560 bytes speed=1765.89 MiB/s
+[server] 127.0.0.1:59106 progress= 70.00% sent=44040192/62914560 bytes speed=1818.61 MiB/s
+[server] 127.0.0.1:59106 progress= 80.00% sent=50331648/62914560 bytes speed=1858.63 MiB/s
+[server] 127.0.0.1:59106 progress= 90.00% sent=56623104/62914560 bytes speed=1755.02 MiB/s
+[server] 127.0.0.1:59106 progress=100.00% sent=62914560/62914560 bytes speed=1795.96 MiB/s
+[server] completed for 127.0.0.1:59106: file=large_60mb.bin bytes=62914560 elapsed=0.0334s cumulative_files=1 cumulative_bytes=62914560
+[server] connection closed: 127.0.0.1:59106

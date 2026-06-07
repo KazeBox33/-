@@ -1,0 +1,15 @@
+[client] progress=  0.42% received=262144/62914560 bytes speed=7.97 MiB/s
+[client] progress= 10.00% received=6291456/62914560 bytes speed=174.79 MiB/s
+[client] progress= 20.00% received=12582912/62914560 bytes speed=317.92 MiB/s
+[client] progress= 30.00% received=18874368/62914560 bytes speed=414.82 MiB/s
+[client] progress= 40.00% received=25165824/62914560 bytes speed=515.89 MiB/s
+[client] progress= 50.00% received=31457280/62914560 bytes speed=569.25 MiB/s
+[client] progress= 60.00% received=37748736/62914560 bytes speed=620.14 MiB/s
+[client] progress= 70.00% received=44040192/62914560 bytes speed=657.58 MiB/s
+[client] progress= 80.00% received=50331648/62914560 bytes speed=720.68 MiB/s
+[client] progress= 90.00% received=56623104/62914560 bytes speed=775.70 MiB/s
+[client] progress=100.00% received=62914560/62914560 bytes speed=828.25 MiB/s
+[client] saved_as=20260607_142416_379351_large_60mb.bin
+[client] total_bytes=62914560
+[client] sha256=0cbfcfa042d6a9b54cc2d59867c8516e7863b1fcaa0d79b52fd61ab7c762c18c
+[client] elapsed=0.0725s

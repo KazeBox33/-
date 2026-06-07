@@ -1,0 +1,5 @@
+[server] listening on 127.0.0.1:19100 root=/Users/xiedongjin/Documents/Codex/2026-06-07/files-mentioned-by-the-user-pdf/work/testdata chunk_size=65536 ssl=False
+[server] client connected: 127.0.0.1:59097
+[server] 127.0.0.1:59097 progress=100.00% sent=70/70 bytes speed=1.10 MiB/s
+[server] completed for 127.0.0.1:59097: file=test.txt bytes=70 elapsed=0.0001s cumulative_files=1 cumulative_bytes=70
+[server] connection closed: 127.0.0.1:59097
